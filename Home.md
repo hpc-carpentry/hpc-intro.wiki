@@ -8,7 +8,4 @@ proper. We have assembled a Task Force aiming to achieve this goal
 by early 2021. If you are interested in helping out, please contact
 us.
 
-### Meeting: September 16, 2020
-
-- Agenda
-- Minutes
+### [Meeting: September 2020](Task-Force-Meeting-2020-09)
