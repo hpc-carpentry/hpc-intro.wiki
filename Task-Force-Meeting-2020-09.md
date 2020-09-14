@@ -7,5 +7,23 @@ We plan to meet on September 16, 2020.
 - Etherpad link
 
 ## Agenda
-
-- Is hpc-intro ready for a beta release? [#174](https://github.com/hpc-carpentry/hpc-intro/issues/174)
+* Updates on lesson development
+  * Is hpc-intro ready for a beta release? [#174](https://github.com/hpc-carpentry/hpc-intro/issues/174)
+  * New lesson plans/proposals
+* Task Force modus operandi (initial suggestions in brackets)
+  * Initial discussion in https://github.com/hpc-carpentry/coordination/issues/12
+  * Lifetime (3 months, renewable)
+  * Minimum/maximum sizes (1/4)
+  * Where to define main task (Milestone in repo)
+    * Subtasks (issues and PRs)
+  * Time commitment (co-working time of 1 hour a week)
+* Task definitions and volunteers
+  * Potential tasks
+    * Diversity
+    * Carpentries incubator
+    * Making hpc-intro ready for a beta release, https://github.com/hpc-carpentry/hpc-intro/issues/174
+    * GitHub triage
+    * Updating the landing page
+    * ...
+* Regular coordination meetings
+  * Which meeting tool? 
