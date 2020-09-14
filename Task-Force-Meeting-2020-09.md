@@ -4,7 +4,9 @@ We plan to meet on 6pm UTC, September 16, 2020.
 
 - Your local time: https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T1800
 - Video conference link
-- Etherpad link
+  - Join Zoom Meeting https://us02web.zoom.us/j/84058724130
+- Etherpad link (actually CodiMD)
+  - https://codimd.carpentries.org/ct7yfc_LSseoC8mEmbVEiQ?both
 
 ## Agenda
 * Updates on lesson development
