@@ -21,7 +21,6 @@ We plan to meet on September 16, 2020.
   * Potential tasks
     * Diversity
     * Carpentries incubator
-    * Making hpc-intro ready for a beta release, https://github.com/hpc-carpentry/hpc-intro/issues/174
     * GitHub triage
     * Updating the landing page
     * ...
