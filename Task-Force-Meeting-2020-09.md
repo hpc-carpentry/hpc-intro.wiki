@@ -1,6 +1,6 @@
 # Task Force Meeting: September 2020
 
-We plan to meet on 6pm UTC, September 16, 2020.
+We plan to meet on 9pm UTC, September 16, 2020.
 
 - Your local time: https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T1800
 - Video conference link
