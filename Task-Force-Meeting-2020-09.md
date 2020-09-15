@@ -1,14 +1,16 @@
 # Task Force Meeting: September 2020
 
-We plan to meet on 9pm UTC, September 16, 2020.
+We plan to meet on September 16, 2020 at 9:00 PM UTC / 11:00 PM CEST / 5:00 PM EDT / 2:00 PM PDT.
 
-- Your local time: https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T2100
-- Video conference link
-  - Join Zoom Meeting https://us02web.zoom.us/j/84058724130
-- Etherpad link (actually CodiMD)
+- Check your local time
+  - https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T2100
+- Join the Zoom meeting
+  - https://us02web.zoom.us/j/84058724130
+- Open the shared notes (CodiMD)
   - https://codimd.carpentries.org/ct7yfc_LSseoC8mEmbVEiQ?both
 
 ## Agenda
+
 * Regular coordination meetings
   * Deciding on a date and time for regular meetings
   * Which meeting tool?
