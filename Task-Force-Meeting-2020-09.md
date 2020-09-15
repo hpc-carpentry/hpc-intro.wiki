@@ -9,6 +9,9 @@ We plan to meet on 9pm UTC, September 16, 2020.
   - https://codimd.carpentries.org/ct7yfc_LSseoC8mEmbVEiQ?both
 
 ## Agenda
+* Regular coordination meetings
+  * Deciding on a date and time for regular meetings
+  * Which meeting tool?
 * Updates on lesson development
   * Is hpc-intro ready for a beta release? [#174](https://github.com/hpc-carpentry/hpc-intro/issues/174)
   * New lesson plans/proposals
@@ -25,6 +28,4 @@ We plan to meet on 9pm UTC, September 16, 2020.
     * Carpentries incubator
     * GitHub triage
     * Updating the landing page
-    * ...
-* Regular coordination meetings
-  * Which meeting tool? 
+    * ... 
