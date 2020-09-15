@@ -2,7 +2,7 @@
 
 We plan to meet on 9pm UTC, September 16, 2020.
 
-- Your local time: https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T1800
+- Your local time: https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T2100
 - Video conference link
   - Join Zoom Meeting https://us02web.zoom.us/j/84058724130
 - Etherpad link (actually CodiMD)
