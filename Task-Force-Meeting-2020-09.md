@@ -3,7 +3,7 @@
 We plan to meet on September 16, 2020 at 9:00 PM UTC / 11:00 PM CEST / 5:00 PM EDT / 2:00 PM PDT.
 
 - Check your local time
-  - https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T2100
+  - https://www.timeanddate.com/worldclock/fixedtime.html?iso=20200916T2100&msg=HPC%20Carpentry%20-%20Task%20Force%20Meeting:%20September%202020
 - Join the Zoom meeting
   - https://us02web.zoom.us/j/84058724130
 - Open the shared notes (CodiMD)
